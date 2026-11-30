@@ -17,3 +17,17 @@
 1e2e1abe1a3b029e07a4ba7972719f3fc8d47222 claude/dazzling-babbage-yxplec # 2026-09-11確認。mainに無い見出し0件。フック類もCLAUDE.mdの@参照もmainに存在する
 a2d25c8945d948785778c1f290e95d6a59cfdeec docs/handoff-session # 2026-09-11確認。mainに無い26行はP9の全行監査より前の暫定リストで、確定リストがmainにある
 850c47fd5b36ffc8d2040beb5be325241070b443 revert/p37-headcount # 2026-09-17確認。PR #65としてmainへマージ済み(af03509)。mainに無い本文は1行のみで、それは「最新の実装コミット」欄の古い版(mainは同じ行を更新済み)
+8966184d5a1b99e1461ef2036414c499040ceb2d claude/add-ishida-member # 2026-11-30確認。mainに無いHANDOFF.mdの本文0行
+398448f1fb3049839b4cee1f0d4670c66b8b8778 claude/add-okamoto-advisor # 2026-11-30確認。mainに無いHANDOFF.mdの本文0行
+1719aa6da2e973ce4aa61fc6cc678add2661543f claude/add-yamaki-member # 2026-11-30確認。mainに無いHANDOFF.mdの本文0行
+bb3ac98f324fae2a88726dfca475d5d6606e4880 claude/concept-this-way-together # 2026-11-30確認。mainに無いHANDOFF.mdの本文0行
+95a8aa05a3660b86159dac5f6e2d27f40c814ba9 claude/concept-this-way-together-rebased # 2026-11-30確認。mainに無いHANDOFF.mdの本文0行
+758b40d25de043922ee814377479ffd85f993131 claude/ishida-remove-leather # 2026-11-30確認。mainに無いHANDOFF.mdの本文0行
+d4ac219d28298e4cada9091892982d370c4b0c96 claude/member-link-button # 2026-11-30確認。mainに無いHANDOFF.mdの本文0行
+abc9aa23bc7f1a10e2272c14e27bab0bd78aee71 claude/okamoto-links # 2026-11-30確認。mainに無いHANDOFF.mdの本文0行
+10bdd35f34d6c8c964ac0e95f7b015791847477e claude/profile-representative # 2026-11-30確認。mainに無いHANDOFF.mdの本文0行
+dcb201cf44f5a4f95c6868a310211122f1a7bec5 claude/sakai-link # 2026-11-30確認。mainに無いHANDOFF.mdの本文0行
+6758b817de871bfe6a50f83436f016b4c769eafa claude/session-uxsn0z # 2026-11-30確認。mainに無いHANDOFF.mdの本文0行
+c4deda6f73281e40b984115bb3bc94f3a29efca7 claude/swap-yamaki-okamoto # 2026-11-30確認。mainに無いHANDOFF.mdの本文0行
+594348434658cbc2895848969c281b2d89cd653b claude/yamaki-facebook-link # 2026-11-30確認。mainに無いHANDOFF.mdの本文0行
+7e8284166b5d42f7415f3b99d718502bc595c77a preview/members-marquee # 2026-11-30確認。mainに無い本文1行は2026-11-18のスマホ写真修正の「プレビュー確認中」版で、mainは同じ件を「本番反映済み」に更新済み
